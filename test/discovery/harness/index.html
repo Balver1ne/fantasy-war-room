@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>smaltworks discovery harness</title>
+    <style>
+      body { font: 14px/1.5 system-ui, sans-serif; margin: 2rem; max-width: 60rem; }
+      pre { background: #f4f4f4; padding: 1rem; overflow-x: auto; }
+      button { font: inherit; padding: 0.4rem 0.8rem; margin-right: 0.5rem; }
+    </style>
+  </head>
+  <body>
+    <h1>smaltworks discovery harness</h1>
+    <p>Milestone D0 of draft-companion. Playwright drives <code>window.harness</code>; the buttons are for checking a
+      deployed copy by hand.</p>
+    <p>
+      <button id="persist-write">Write a row</button>
+      <button id="persist-read">Read rows (reload first)</button>
+    </p>
+    <pre id="out">starting…</pre>
+    <script type="module" src="./main.ts"></script>
+  </body>
+</html>

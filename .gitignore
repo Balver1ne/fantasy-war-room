@@ -10,6 +10,7 @@ vendor-src/
 
 # --- Node / build / test output ---
 node_modules/
+.cache/
 dist/
 coverage/
 playwright-report/

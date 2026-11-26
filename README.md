@@ -17,8 +17,8 @@ Nothing usable yet.
 ## Setup
 Requires Node 22 LTS.
 
-- **Mac:** `brew install node@22`
-- **Windows:** install Node 22 LTS from https://nodejs.org
+- **Mac and Windows:** install Node 22 LTS from https://nodejs.org. (On macOS 13, Homebrew
+  builds Node from source, which takes hours; the nodejs.org build doesn't.)
 
 Then, from the repo root (same on both):
 

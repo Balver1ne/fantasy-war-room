@@ -1,0 +1,54 @@
+name: test
+
+on:
+  push:
+    branches: [main, 'v2/**']
+  pull_request:
+
+jobs:
+  node:
+    # Mac and Windows are both development machines (CLAUDE.md); CI runs Linux and Windows.
+    strategy:
+      fail-fast: false
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx tsc --noEmit
+      - run: npx vitest run
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: discovery-node-${{ matrix.os }}
+          path: test-results/discovery-node.json
+          if-no-files-found: ignore
+
+  browser:
+    # Playwright's browsers don't install on macOS 13, so the browser suite runs here (and on Windows locally).
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .nvmrc
+          cache: npm
+      - run: npm ci
+      - run: npx playwright install --with-deps chromium firefox webkit
+      - run: npx vite build
+        env:
+          DEPLOY_TARGET: github
+      - run: npx playwright test
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: discovery-browser
+          path: |
+            test-results/
+            playwright-report/
+          if-no-files-found: ignore
