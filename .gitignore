@@ -1,40 +1,27 @@
-# --- Project-critical (the rules that actually matter) ---
-# imported CSVs/PDFs and runtime data — ALL subscriber content lives here
-data/
-# warroom.db and any SQLite artifacts
-*.db
-*.db-journal
-*.db-wal
-*.db-shm
+# --- Never commit user or subscriber data (DESIGN.md §2.6) ---
+# Real exports (FantasyPros, 4for4, ...) stay outside the repo. If you must keep some
+# locally for testing, put them here.
+private-data/
 .env
 .env.*
 
-# --- Python (backend) ---
-__pycache__/
-*.py[cod]
-.venv/
-venv/
-*.egg-info/
-.pytest_cache/
-.ruff_cache/
-.coverage
-htmlcov/
+# --- Reference clones of smaltworks (DESIGN.md §4.2), read-only ---
+vendor-src/
 
-# --- Node / React (frontend) ---
+# --- Node / build / test output ---
 node_modules/
-frontend/dist/
-frontend/.vite/
+dist/
+coverage/
+playwright-report/
+test-results/
+blob-report/
+*.tsbuildinfo
 npm-debug.log*
 
-# --- OS / editor noise ---
+# --- OS / editor ---
 .DS_Store
 Thumbs.db
 .idea/
 .vscode/
-
-# Cursor
-#  Cursor is an AI-powered code editor. `.cursorignore` specifies files/directories to
-#  exclude from AI features like autocomplete and code analysis. Recommended for sensitive data
-#  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
