@@ -3,6 +3,5 @@
   "@smaltworks/smaltql": { "repo": "stenhoor/smaltql", "ref": "6aa16323b4712ca4837178aa6c7d68fa8de3f80e" },
   "@smaltworks/smaltdf": { "repo": "stenhoor/smaltdf", "ref": "3ff152c04575e8e2f1b6563d7fbf7b60f275f3a4" },
   "@smaltdb/io": { "repo": "stenhoor/smaltdb-io", "ref": "1110d652797d26270654b53c776e29c8d8b04e65" },
-  "@smaltdb/external": { "repo": "stenhoor/smaltdb-external", "ref": "40c0bd9fde039814bc8c9733fb44990418acccae" },
-  "smaltkit": { "repo": "stenhoor/smaltkit", "ref": "4c9256710a089d71937f5c2a03f53b41002b568e" }
+  "@smaltdb/external": { "repo": "stenhoor/smaltdb-external", "ref": "40c0bd9fde039814bc8c9733fb44990418acccae" }
 }

@@ -33,7 +33,7 @@ export default defineConfig({
   webServer: remote
     ? undefined
     : [
-        { command: 'npx vite preview', port: 4173, env: { ...env, PORT: '4173' }, reuseExistingServer: false },
-        { command: 'npx vite preview', port: 4174, env: { ...env, PORT: '4174', COI: '1' }, reuseExistingServer: false },
+        { command: 'npx vite preview --bypass-lock', port: 4173, env: { ...env, PORT: '4173' }, reuseExistingServer: false },
+        { command: 'npx vite preview --bypass-lock', port: 4174, env: { ...env, PORT: '4174', COI: '1' }, reuseExistingServer: false },
       ],
 });

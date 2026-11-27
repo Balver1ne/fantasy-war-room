@@ -26,7 +26,6 @@
     "@smaltdb/io": "file:vendor/smaltworks/smaltdb-io-1110d652797d26270654b53c776e29c8d8b04e65.tgz",
     "@smaltworks/smaltdf": "file:vendor/smaltworks/smaltworks-smaltdf-3ff152c04575e8e2f1b6563d7fbf7b60f275f3a4.tgz",
     "@smaltworks/smaltql": "file:vendor/smaltworks/smaltworks-smaltql-6aa16323b4712ca4837178aa6c7d68fa8de3f80e.tgz",
-    "smaltdb": "file:vendor/smaltworks/smaltdb-1a995ea01fafee6b346b9ee8aa074ac2efe5c5c7.tgz",
-    "smaltkit": "file:vendor/smaltworks/smaltkit-4c9256710a089d71937f5c2a03f53b41002b568e.tgz"
+    "smaltdb": "file:vendor/smaltworks/smaltdb-1a995ea01fafee6b346b9ee8aa074ac2efe5c5c7.tgz"
   }
 }
