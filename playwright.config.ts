@@ -27,7 +27,8 @@ export default defineConfig({
   timeout: 120_000,
   fullyParallel: false,
   workers: 1,
-  reporter: [['list'], ['json', { outputFile: 'test-results/discovery.json' }]],
+  // In CI the github reporter turns each failure into an annotation, readable through the API without a login.
+  reporter: [process.env.CI ? ['github'] : ['list'], ['json', { outputFile: 'test-results/discovery.json' }]],
   projects,
   webServer: remote
     ? undefined

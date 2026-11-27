@@ -1,2 +1,4 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+# Vendored smaltworks builds: their checksums are in package-lock.json, so no line-ending conversion, ever.
+*.tgz binary
